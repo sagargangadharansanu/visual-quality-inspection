@@ -1,13 +1,14 @@
 {
   "category": "screw",
+  "roi": true,
   "n_test_good": 41,
   "n_test_defective": 119,
-  "image_auroc": 0.9389,
-  "pixel_auroc": 0.9862,
+  "image_auroc": 0.9453,
+  "pixel_auroc": 0.9923,
   "zero_escapes": {
-    "threshold": 0.4444,
-    "false_rejects": 19,
-    "false_reject_rate": 0.4634
+    "threshold": 0.4109,
+    "false_rejects": 32,
+    "false_reject_rate": 0.7805
   },
   "zero_false_rejects": {
     "threshold": 0.5831,
@@ -15,12 +16,12 @@
     "escape_rate": 0.7311
   },
   "mean_score_by_type": {
-    "good": 0.451,
-    "manipulated_front": 0.524,
-    "scratch_head": 0.536,
+    "good": 0.437,
+    "manipulated_front": 0.521,
+    "scratch_head": 0.527,
     "scratch_neck": 0.652,
-    "thread_side": 0.517,
-    "thread_top": 0.57
+    "thread_side": 0.504,
+    "thread_top": 0.565
   },
   "memory_bank_size": 25088
 }
